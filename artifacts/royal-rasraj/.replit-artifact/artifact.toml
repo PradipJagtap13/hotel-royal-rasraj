@@ -1,0 +1,25 @@
+kind = "web"
+previewPath = "/"
+title = "Royal Rasraj Hotel Website"
+description = "A warm, responsive website for Royal Rasraj hotel and banquet hall in Deopur, Dhule, helping guests learn about rooms, rooftop dining, events, amenities, location, and contact options."
+version = "1.0.0"
+id = "artifacts/royal-rasraj"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25282
+
+[services.development]
+run = "pnpm --filter @workspace/royal-rasraj run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/royal-rasraj", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/royal-rasraj/dist/public"
+
+
+[services.env]
+PORT = "25282"
+BASE_PATH = "/"

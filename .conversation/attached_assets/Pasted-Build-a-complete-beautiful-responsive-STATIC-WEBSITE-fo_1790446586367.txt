@@ -1,0 +1,828 @@
+Build a complete, beautiful, responsive STATIC WEBSITE for the following business:
+
+BUSINESS NAME:
+ROYAL RASRAJ
+
+BUSINESS CATEGORY:
+Hotel & Banquet Hall
+
+ADDRESS:
+Royal Rasraj,
+Mumbai Agra Highway,
+Nagao Bari, Diversion Road,
+Deopur, Dhule,
+Maharashtra 424005, India
+
+PHONE:
++91 75075 45093
+
+WHATSAPP:
++91 75075 45093
+
+GOOGLE BUSINESS PROFILE:
+https://maps.app.goo.gl/ymffrYxQ4Famiryd8?g_st=aw
+
+
+IMPORTANT BUSINESS POSITIONING:
+Royal Rasraj is a comfortable, convenient and approachable hotel and banquet hall in Dhule. It should NOT be presented as an ultra-luxury hotel, resort, palace or premium five-star property.
+
+The website should communicate:
+- Comfort
+- Convenience
+- Cleanliness
+- Trust
+- Practical hospitality
+- Family-friendly stay
+- Convenient location
+- Comfortable rooms
+- Rooftop dining
+- Events and functions
+- Easy accessibility
+- Helpful service
+
+Do NOT make the website look excessively luxurious, royal, expensive or overly sophisticated.
+
+
+==================================================
+IMPORTANT SEO INSTRUCTION
+==================================================
+
+I am also providing a PDF file named:
+
+"Pre-Build SEO Instructions"
+
+This PDF contains mandatory SEO rules that MUST be followed during the entire website development.
+
+BEFORE building the website:
+1. Read and understand the entire "Pre-Build SEO Instructions" PDF.
+2. Treat every applicable instruction in that PDF as MANDATORY.
+3. Follow those SEO rules throughout the HTML structure, content, headings, metadata, image handling, URLs, internal linking, accessibility and technical SEO.
+4. Do NOT ignore, replace or contradict those instructions.
+5. If there is a conflict between your default SEO practices and the PDF instructions, follow the PDF instructions.
+6. Do not invent SEO claims, reviews, awards, ratings, facilities or business information that are not provided.
+
+The final website should be properly optimized according to the provided PDF while still sounding natural and human-written.
+
+
+==================================================
+TECHNOLOGY REQUIREMENTS
+==================================================
+
+Build this as a STATIC WEBSITE only.
+
+Use:
+- HTML5
+- CSS3
+- Vanilla JavaScript only where genuinely useful
+- No React
+- No Next.js
+- No backend
+- No database
+- No authentication
+- No CMS
+- No server-side application
+- No unnecessary frameworks
+
+The website must be easy to deploy as a static website.
+
+Keep the code clean, organized, maintainable and production-ready.
+
+Suggested structure:
+
+/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+│   └── placeholder images / logo
+└── README.md
+
+If you believe a different static structure is better, keep it simple and explain the structure in README.md.
+
+
+==================================================
+LOGO
+==================================================
+
+I have attached the official Royal Rasraj logo with this prompt.
+
+Use the provided logo in the website.
+
+IMPORTANT:
+- Do not redesign the logo.
+- Do not change its proportions.
+- Do not distort or stretch it.
+- Use it naturally in the header/navigation and footer where appropriate.
+- Make sure the logo remains readable on both desktop and mobile.
+- If necessary, create a suitable light/dark surrounding area behind the logo so it remains visible.
+
+The attached logo has a gold/cream emblem on a dark background.
+
+Use the logo as a branding reference, but DO NOT make the entire website dark gold or overly royal.
+
+
+==================================================
+DESIGN DIRECTION
+==================================================
+
+Create a clean, modern, warm and trustworthy hotel website.
+
+The visual style should feel like:
+
+"Comfortable local hotel + convenient stay + welcoming hospitality"
+
+NOT:
+
+"Luxury palace + five-star resort + expensive premium hotel"
+
+Use a balanced and approachable color palette.
+
+Suggested direction:
+- Warm off-white / cream backgrounds
+- Deep charcoal or dark neutral text
+- Muted gold as a small brand accent
+- Subtle earthy tones
+- White cards and clean sections
+- Good contrast
+- Plenty of whitespace
+
+Avoid:
+- Excessive gradients
+- Excessive gold
+- Black-and-gold luxury styling everywhere
+- Glassmorphism everywhere
+- Neon colors
+- Excessive animations
+- Huge decorative elements
+- Overly artistic fonts
+- Luxury-resort clichés
+- Too many borders
+- Excessive shadows
+
+Typography:
+Use modern, highly readable fonts.
+
+Prefer:
+- Inter
+- Poppins
+- Manrope
+- or another clean sans-serif font
+
+Do NOT use overly decorative or fancy typography.
+
+The website should feel professional and easy to read for families, business travelers and event customers.
+
+
+==================================================
+WEBSITE STRUCTURE
+==================================================
+
+Create a polished single-page hotel website with the following sections:
+
+1. Header / Navigation
+2. Hero Section
+3. About Royal Rasraj
+4. Stay / Comfortable Rooms
+5. Rooftop Dining
+6. Banquet Hall & Events
+7. Amenities
+8. Gallery
+9. Location
+10. Contact / Inquiry Form
+11. Footer
+
+
+==================================================
+1. HEADER / NAVIGATION
+==================================================
+
+Create a clean sticky or semi-sticky header.
+
+Include:
+- Royal Rasraj logo
+- Navigation links:
+  Home
+  About
+  Rooms
+  Dining
+  Banquet
+  Amenities
+  Gallery
+  Contact
+
+Keep navigation simple.
+
+Do NOT put multiple CTA buttons in the header.
+
+A single subtle "Contact" or "WhatsApp" action is acceptable if it fits the design.
+
+On mobile:
+- Use a clean hamburger menu.
+- Make sure navigation is easy to use.
+- Ensure the menu closes after selecting a section.
+
+
+==================================================
+2. HERO SECTION
+==================================================
+
+Create a welcoming hotel hero section.
+
+Use a high-quality placeholder hotel image that can later be replaced with the hotel's actual photograph.
+
+The hero should communicate:
+- Comfortable stay
+- Convenient location
+- Hotel & banquet facilities
+
+Suggested heading direction:
+
+"Comfort. Convenience. Hospitality"
+
+OR create a better natural alternative based on the same idea.
+
+Do NOT use headings such as:
+- "Experience Royal Luxury"
+- "Where Luxury Meets Elegance"
+- "A Palace of Luxury"
+- "Indulge in Opulence"
+
+The business is not positioned as a luxury hotel.
+
+Add a short supporting paragraph mentioning Royal Rasraj's convenient location in Deopur, Dhule and its accommodation and event facilities.
+
+Hero should have ONE primary action only, such as:
+"Contact Us"
+
+A WhatsApp action can be used as a secondary subtle action, but don't overload the hero with buttons.
+
+Use the WhatsApp number:
++91 75075 45093
+
+WhatsApp link:
+https://wa.me/917507545093
+
+
+==================================================
+3. ABOUT ROYAL RASRAJ
+==================================================
+
+Create a simple, trustworthy About section.
+
+Explain that Royal Rasraj provides a convenient place to stay in Dhule along with facilities for dining and events.
+
+Mention:
+- Comfortable accommodation
+- Convenient location
+- Rooftop dining
+- Banquet facilities
+- Parking
+- Wi-Fi
+- 24/7 front desk
+
+Do not make unsupported claims such as:
+- "best hotel in Dhule"
+- "No. 1 hotel"
+- "5-star service"
+- "luxury accommodation"
+- "award-winning"
+- "the finest hotel"
+
+unless such information is explicitly provided later.
+
+
+==================================================
+4. ROOMS / STAY SECTION
+==================================================
+
+Create a "Comfortable Rooms" section.
+
+Use 2-3 placeholder room/property images.
+
+Do not invent:
+- Room prices
+- Room categories
+- Room sizes
+- Bed types
+- Number of rooms
+- Specific in-room facilities
+
+unless they are later provided.
+
+Use general copy focused on:
+- Comfortable stay
+- Convenient accommodation
+- Clean and welcoming environment
+- Suitable for travelers visiting Dhule
+
+Include a simple "Enquire About Rooms" or "Contact Us" action if needed.
+
+Do not create a fake online booking system.
+
+
+==================================================
+5. ROOFTOP DINING
+==================================================
+
+Create a visually appealing section for rooftop dining.
+
+Use a placeholder image.
+
+Describe it generally as a rooftop dining space suitable for guests looking to enjoy a meal in a relaxed setting.
+
+Do not invent:
+- Menu items
+- Cuisine types
+- Opening hours
+- Alcohol availability
+- Food prices
+
+unless provided.
+
+Keep the section simple and attractive.
+
+
+==================================================
+6. BANQUET HALL & EVENTS
+==================================================
+
+Create a dedicated Banquet Hall section.
+
+Mention that Royal Rasraj provides a banquet hall suitable for events and functions.
+
+Potential use cases can be described generally:
+- Family functions
+- Social gatherings
+- Celebrations
+- Meetings
+- Events
+
+Do not invent:
+- Hall capacity
+- Pricing
+- Decoration packages
+- Catering packages
+- Event packages
+
+unless provided.
+
+Include one clear "Enquire for Your Event" action leading to the contact section or WhatsApp.
+
+Use a placeholder banquet/event image.
+
+
+==================================================
+7. AMENITIES
+==================================================
+
+Create a clean amenities grid with icons.
+
+Use only the following confirmed amenities:
+
+- Comfortable Rooms
+- Rooftop Dining
+- Banquet Hall
+- 24/7 Front Desk
+- Parking
+- Wi-Fi
+- Convenient Location
+
+Use simple line-style icons.
+
+Avoid excessive animation.
+
+
+==================================================
+8. GALLERY
+==================================================
+
+Create a clean responsive image gallery.
+
+Use placeholder images for:
+- Exterior
+- Rooms
+- Dining
+- Rooftop
+- Banquet Hall
+- Common areas
+
+IMPORTANT:
+Clearly organize the image paths so actual hotel photos can easily replace the placeholders later.
+
+Do not use random unrelated luxury hotel photos that could misrepresent the business.
+
+Use neutral hotel/property placeholders if actual images are unavailable.
+
+Add descriptive ALT text following the SEO instructions in the provided PDF.
+
+
+==================================================
+9. LOCATION SECTION
+==================================================
+
+Create a location section containing:
+
+Royal Rasraj
+Mumbai Agra Highway,
+Nagao Bari, Diversion Road,
+Deopur, Dhule,
+Maharashtra 424005
+
+Include a "View on Google Maps" link using:
+
+https://maps.app.goo.gl/ymffrYxQ4Famiryd8?g_st=aw
+
+Add Embedded google map: 
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3726.483416798361!2d74.77547437502876!3d20.933093180692364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdec5d9a5150ae7%3A0xa49f154d26443985!2sROYAL%20RASRAJ!5e0!3m2!1sen!2sin!4v1790445362619!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+If an embedded map is used, keep it lightweight.
+
+Do not fabricate nearby landmarks or distances.
+
+
+==================================================
+10. CONTACT SECTION
+==================================================
+
+Create a clean contact section.
+
+Display:
+
+Royal Rasraj
+Mumbai Agra Highway,
+Nagao Bari, Diversion Road,
+Deopur, Dhule,
+Maharashtra 424005
+
+Phone:
++91 75075 45093
+
+WhatsApp:
++91 75075 45093
+
+Google Business Profile:
+https://maps.app.goo.gl/ymffrYxQ4Famiryd8?g_st=aw
+
+
+CONTACT FORM:
+
+Create a frontend-only contact/inquiry form containing exactly these fields:
+
+1. Name
+2. Mobile Number
+3. Email
+4. Message
+
+Add appropriate labels and validation.
+
+The form must NOT require a backend or database.
+
+Prepare the form so I can connect it to Formspree later.
+
+Use a clearly marked placeholder such as:
+
+<form action="YOUR_FORMSPREE_ENDPOINT" method="POST">
+
+Do not actually create backend form processing.
+
+Include:
+- Required field validation where appropriate
+- Proper input types
+- Accessible labels
+- Helpful error messages
+- Mobile-friendly design
+
+Add a simple success message area that can be used after connecting Formspree.
+
+Do not claim that the form sends emails until a real Formspree endpoint is added.
+
+
+==================================================
+WHATSAPP
+==================================================
+
+Add a WhatsApp button using:
+
+https://wa.me/917507545093
+
+Number:
++91 75075 45093
+
+Use a single floating WhatsApp button at the bottom-right of the website.
+
+The floating button should:
+- Be clearly visible
+- Not cover important content
+- Work properly on mobile
+- Open WhatsApp with a pre-filled message
+
+Suggested pre-filled message:
+
+"Hello Royal Rasraj, I would like to know more about your rooms / banquet facilities."
+
+
+Do not place WhatsApp buttons everywhere.
+
+One floating WhatsApp button + one appropriate contact action is enough.
+
+
+==================================================
+FOOTER
+==================================================
+
+Create a simple professional footer containing:
+
+- Royal Rasraj logo
+- Short business description
+- Address
+- Phone number
+- WhatsApp link
+- Navigation links
+- Google Maps link
+- Copyright
+
+Example:
+
+© 2026 Royal Rasraj. All rights reserved.
+
+Do not add fake social media accounts.
+
+If social media links are not provided, do not invent them.
+
+
+==================================================
+CONTENT RULES
+==================================================
+
+VERY IMPORTANT:
+
+Do not invent business information.
+
+Only use the information provided in this prompt.
+
+Do not fabricate:
+- Customer reviews
+- Ratings
+- Awards
+- Prices
+- Room counts
+- Room types
+- Hotel star rating
+- Hall capacity
+- Restaurant menu
+- Food prices
+- Check-in/check-out times
+- Nearby attractions
+- Distances
+- Special offers
+- Facilities not listed above
+
+If information is missing, write neutral content instead of making up facts.
+
+The copy should be natural, concise and human-friendly.
+
+Avoid excessive marketing language.
+
+Avoid keyword stuffing.
+
+
+==================================================
+RESPONSIVE DESIGN
+==================================================
+
+The website must be fully responsive.
+
+Test the design for:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+Pay special attention to:
+- Navigation
+- Hero section
+- Logo
+- Typography
+- Gallery
+- Contact form
+- Floating WhatsApp button
+- Footer
+
+No horizontal scrolling should occur.
+
+Buttons and form fields must be comfortable to tap on mobile.
+
+
+==================================================
+ACCESSIBILITY
+==================================================
+
+Follow good accessibility practices:
+
+- Semantic HTML5
+- Proper heading hierarchy
+- Accessible navigation
+- Labels for every form field
+- Alt text for images
+- Keyboard-friendly interactive elements
+- Good color contrast
+- Visible focus states
+- ARIA attributes only where necessary
+
+Do not use text embedded inside images for important information.
+
+
+==================================================
+SEO
+==================================================
+
+Follow the provided "Pre-Build SEO Instructions" PDF STRICTLY.
+
+Also implement standard technical SEO where it does not conflict with the PDF:
+
+- Proper <title>
+- Meta description
+- Canonical URL placeholder
+- Semantic HTML
+- Correct heading hierarchy
+- Descriptive image alt attributes
+- Open Graph metadata
+- Twitter/X card metadata if appropriate
+- robots.txt
+- sitemap.xml
+- LocalBusiness / Hotel structured data ONLY where the provided information supports it
+- Correct NAP information
+- Mobile-friendly structure
+- Fast-loading assets
+- Descriptive page sections
+- Clean internal navigation
+
+Do not keyword-stuff the website.
+
+Do not create fake SEO content.
+
+Use Dhule, Maharashtra naturally where appropriate.
+
+Before finalizing, verify that the SEO implementation complies with the uploaded PDF.
+
+
+==================================================
+PERFORMANCE
+==================================================
+
+Keep the website lightweight and fast.
+
+- Optimize image loading
+- Use lazy loading for below-the-fold images
+- Avoid unnecessary libraries
+- Avoid unnecessary JavaScript
+- Minimize layout shifts
+- Use responsive image sizing where appropriate
+- Avoid huge unoptimized placeholder images
+- Keep CSS organized
+
+Do not add libraries just for visual effects.
+
+
+==================================================
+ANIMATIONS
+==================================================
+
+Use subtle animations only.
+
+Examples:
+- Gentle fade-in
+- Small hover transitions
+- Smooth scrolling
+- Subtle image hover effects
+
+Avoid:
+- Excessive parallax
+- Large motion effects
+- Constant animations
+- Distracting transitions
+
+The website should feel calm and professional.
+
+
+==================================================
+IMPORTANT DESIGN RULE: AVOID BUTTON OVERLOAD
+==================================================
+
+Do NOT place buttons everywhere.
+
+The main conversion actions should be:
+
+1. Contact / Enquire
+2. WhatsApp
+
+Use text links where appropriate instead of turning every section into a CTA.
+
+The website should feel informative rather than like an aggressive sales landing page.
+
+
+==================================================
+PLACEHOLDER IMAGE SYSTEM
+==================================================
+
+Use placeholder images that can easily be replaced later.
+
+Keep all image references organized inside:
+
+/images/
+
+Use clear filenames such as:
+
+hotel-exterior-placeholder.jpg
+room-placeholder.jpg
+rooftop-dining-placeholder.jpg
+banquet-hall-placeholder.jpg
+hotel-gallery-1.jpg
+hotel-gallery-2.jpg
+
+When actual Royal Rasraj photographs are provided later, I should be able to replace the files without modifying the overall website structure.
+
+Do not use images that visually suggest a luxury resort if the actual property is a normal comfortable hotel.
+
+
+==================================================
+CODE QUALITY
+==================================================
+
+Write clean production-quality code.
+
+Requirements:
+- Semantic HTML
+- Organized CSS
+- No unnecessary inline CSS
+- No unnecessary JavaScript
+- Meaningful class names
+- Reusable styles
+- CSS variables for colors
+- Responsive media queries
+- Proper comments for sections
+- No broken links
+- No console errors
+- No placeholder lorem ipsum
+- No fake information
+
+Make the code easy for another developer to edit later.
+
+
+==================================================
+FINAL QUALITY CHECK
+==================================================
+
+Before considering the website complete, verify:
+
+[ ] Logo is correctly used
+[ ] Website is fully responsive
+[ ] Website looks clean and trustworthy
+[ ] Website does NOT look like a luxury resort
+[ ] Typography is modern and readable
+[ ] No excessive gold/black styling
+[ ] No excessive buttons
+[ ] WhatsApp button works
+[ ] Phone number is clickable on mobile
+[ ] Contact form has Name, Mobile Number, Email and Message
+[ ] Form is prepared for Formspree
+[ ] No backend is required
+[ ] No database is used
+[ ] Google Maps link works
+[ ] All provided business information is accurate
+[ ] No fake reviews or claims
+[ ] Placeholder images can easily be replaced
+[ ] SEO PDF instructions are followed
+[ ] SEO metadata is implemented
+[ ] Accessibility basics are implemented
+[ ] No horizontal scrolling
+[ ] No console errors
+[ ] Website loads quickly
+[ ] Navigation works correctly
+[ ] Mobile navigation works correctly
+[ ] Footer is complete
+
+
+==================================================
+FINAL OUTPUT
+==================================================
+
+Build the website directly in the Replit project.
+
+After development:
+1. Check all pages/sections visually.
+2. Check desktop and mobile responsiveness.
+3. Check all navigation links.
+4. Check WhatsApp link.
+5. Check phone link.
+6. Check Google Maps link.
+7. Check form validation.
+8. Confirm the Formspree action is clearly marked as a placeholder.
+9. Check the SEO implementation against the uploaded "Pre-Build SEO Instructions" PDF.
+10. Fix any visual, responsive, accessibility or code issues you find.
+
+The final result should look like a real, professionally designed website for a comfortable and trustworthy hotel in Dhule — NOT like an AI-generated template and NOT like a luxury palace/resort website.
