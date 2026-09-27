@@ -109,7 +109,7 @@ function App() {
       <header className="site-header sticky top-0 z-40">
         <div className="container-wide flex h-[74px] items-center justify-between gap-5">
           <button type="button" onClick={() => scrollToSection('home')} className="flex shrink-0 items-center gap-3 text-left" aria-label="Royal Rasraj home" data-testid="button-home">
-            <img src="/images/royalrasraj-logo.png" alt="Royal Rasraj official logo" width="74" height="46" className="h-11 w-[72px] object-contain" />
+            <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="74" height="46" className="h-11 w-[72px] object-contain" />
             <span className="border-l border-border pl-3 font-display text-[clamp(1.45rem,2.2vw,2rem)] font-medium leading-none tracking-[-.02em] text-[#252525]">Royal Rasraj</span>
           </button>
 
@@ -303,7 +303,7 @@ function App() {
         <div className="container-wide">
           <div className="grid gap-10 border-b border-primary-foreground/15 pb-10 md:grid-cols-[1.3fr_1fr_1fr]">
             <div>
-              <img src="/images/royalrasraj-logo.png" alt="Royal Rasraj official logo" width="120" height="75" className="h-16 w-24 object-contain" />
+              <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="120" height="75" className="h-16 w-24 object-contain" />
               <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/70">A comfortable local hotel and banquet hall in Deopur, Dhule, with accommodation, rooftop dining and spaces for gatherings.</p>
             </div>
              <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Explore</h2><nav className="mt-4 grid gap-2.5" aria-label="Footer navigation">{navItems.map(([label, id]) => id === 'rooms' ? <a href="/rooms.html" key={id} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</a> : <button type="button" key={id} onClick={() => scrollToSection(id)} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</button>)}</nav></div>
