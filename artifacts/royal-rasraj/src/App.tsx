@@ -196,7 +196,6 @@ function App() {
               <SectionIntro eyebrow="Stay" title="A room to settle into.">A clean, welcoming base for nights in Dhule — whether you are here for a family visit, work or an event nearby. Enquire directly for the accommodation details you need.</SectionIntro>
               <div className="mt-8 flex flex-wrap items-center gap-5">
                  <a href="/rooms.html" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition hover:bg-secondary" data-testid="button-rooms-enquire">Explore All Rooms <ArrowRight size={16} /></a>
-                <span className="text-sm text-muted-foreground">No online booking claims — just a direct conversation.</span>
               </div>
             </div>
           </div>
