@@ -110,7 +110,7 @@ function App() {
         <div className="container-wide flex h-[74px] items-center justify-between gap-5">
           <button type="button" onClick={() => scrollToSection('home')} className="flex shrink-0 items-center gap-3 text-left" aria-label="Royal Rasraj home" data-testid="button-home">
             <img src="/images/royalrasraj-logo.png" alt="Royal Rasraj official logo" width="74" height="46" className="h-11 w-[72px] object-contain" />
-            <span className="hidden border-l border-border pl-3 text-[11px] font-semibold uppercase tracking-[.16em] text-muted-foreground sm:block">Hotel &amp; Banquet Hall</span>
+            <span className="border-l border-border pl-3 text-sm font-bold tracking-[.08em] text-foreground">Royal Rasraj</span>
           </button>
 
           <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
