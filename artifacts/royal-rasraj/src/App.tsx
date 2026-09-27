@@ -80,6 +80,10 @@ function App() {
     let tag = document.querySelector('meta[name="description"]');
     if (!tag) { tag = document.createElement('meta'); tag.setAttribute('name', 'description'); document.head.appendChild(tag); }
     tag.setAttribute('content', description);
+    const hashId = window.location.hash.slice(1);
+    if (hashId) {
+      requestAnimationFrame(() => document.getElementById(hashId)?.scrollIntoView({ block: 'start' }));
+    }
   }, []);
 
   const validateForm = () => {
@@ -111,7 +115,9 @@ function App() {
 
           <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
             {navItems.map(([label, id]) => (
-              <button type="button" key={id} onClick={() => scrollToSection(id)} className="nav-link text-[13px] font-semibold" data-testid={`link-nav-${id}`}>{label}</button>
+              id === 'rooms'
+                ? <a href="/rooms.html" key={id} className="nav-link text-[13px] font-semibold" data-testid={`link-nav-${id}`}>{label}</a>
+                : <button type="button" key={id} onClick={() => scrollToSection(id)} className="nav-link text-[13px] font-semibold" data-testid={`link-nav-${id}`}>{label}</button>
             ))}
           </nav>
 
@@ -130,9 +136,9 @@ function App() {
           <div id="mobile-navigation" className="border-t border-border bg-background px-5 py-4 md:hidden">
             <nav className="container-wide flex flex-col gap-1" aria-label="Mobile navigation">
               {navItems.map(([label, id]) => (
-                <button type="button" key={id} onClick={() => scrollToSection(id, () => setMenuOpen(false))} className="flex items-center justify-between border-b border-border/70 py-3 text-left text-sm font-semibold text-foreground" data-testid={`link-mobile-${id}`}>
-                  {label}<ChevronRight size={16} className="text-primary" />
-                </button>
+                id === 'rooms'
+                  ? <a href="/rooms.html" key={id} onClick={() => setMenuOpen(false)} className="flex items-center justify-between border-b border-border/70 py-3 text-left text-sm font-semibold text-foreground" data-testid={`link-mobile-${id}`}>{label}<ChevronRight size={16} className="text-primary" /></a>
+                  : <button type="button" key={id} onClick={() => scrollToSection(id, () => setMenuOpen(false))} className="flex items-center justify-between border-b border-border/70 py-3 text-left text-sm font-semibold text-foreground" data-testid={`link-mobile-${id}`}>{label}<ChevronRight size={16} className="text-primary" /></button>
               ))}
               <a href={phoneHref} className="mt-3 flex items-center gap-2 py-2 text-sm font-bold text-primary" data-testid="link-mobile-phone"><Phone size={16} /> +91 75075 45093</a>
             </nav>
@@ -189,7 +195,7 @@ function App() {
             <div>
               <SectionIntro eyebrow="Stay" title="A room to settle into.">A clean, welcoming base for nights in Dhule — whether you are here for a family visit, work or an event nearby. Enquire directly for the accommodation details you need.</SectionIntro>
               <div className="mt-8 flex flex-wrap items-center gap-5">
-                <button type="button" onClick={() => scrollToSection('contact')} className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition hover:bg-secondary" data-testid="button-rooms-enquire">Enquire about rooms <ArrowRight size={16} /></button>
+                 <a href="/rooms.html" className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-bold text-primary-foreground transition hover:bg-secondary" data-testid="button-rooms-enquire">Explore All Rooms <ArrowRight size={16} /></a>
                 <span className="text-sm text-muted-foreground">No online booking claims — just a direct conversation.</span>
               </div>
             </div>
@@ -301,7 +307,7 @@ function App() {
               <img src="/images/royalrasraj-logo.png" alt="Royal Rasraj official logo" width="120" height="75" className="h-16 w-24 object-contain" />
               <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/70">A comfortable local hotel and banquet hall in Deopur, Dhule, with accommodation, rooftop dining and spaces for gatherings.</p>
             </div>
-            <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Explore</h2><nav className="mt-4 grid gap-2.5" aria-label="Footer navigation">{navItems.map(([label, id]) => <button type="button" key={id} onClick={() => scrollToSection(id)} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</button>)}</nav></div>
+             <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Explore</h2><nav className="mt-4 grid gap-2.5" aria-label="Footer navigation">{navItems.map(([label, id]) => id === 'rooms' ? <a href="/rooms.html" key={id} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</a> : <button type="button" key={id} onClick={() => scrollToSection(id)} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</button>)}</nav></div>
             <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Contact</h2><address className="mt-4 not-italic text-sm leading-7 text-primary-foreground/70">Mumbai Agra Highway,<br />Nagao Bari, Diversion Road,<br />Deopur, Dhule,<br />Maharashtra 424005, India</address><a href={phoneHref} className="mt-3 block text-sm font-semibold text-primary-foreground hover:text-accent" data-testid="link-footer-phone">+91 75075 45093</a><a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm text-accent hover:underline" data-testid="link-footer-map">Google Maps <ExternalLink size={13} /></a></div>
           </div>
           <div className="flex flex-col justify-between gap-3 pt-6 text-xs text-primary-foreground/55 sm:flex-row"><span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved.</span><span>Comfortable stay · Deopur, Dhule</span></div>

@@ -41,6 +41,7 @@ function serveNotFoundPage() {
         const pathname = new URL(req.url ?? '/', 'http://localhost').pathname;
         const isHandledByVite =
           pathname === '/' ||
+          pathname === '/rooms.html' ||
           pathname === '/robots.txt' ||
           pathname === '/sitemap.xml' ||
           pathname === '/404.html' ||
@@ -63,7 +64,7 @@ function serveNotFoundPage() {
     configurePreviewServer(server: { middlewares: { use: (handler: (req: any, res: any, next: () => void) => void) => void } }) {
       server.middlewares.use((req, res, next) => {
         const pathname = new URL(req.url ?? '/', 'http://localhost').pathname;
-        if (pathname === '/' || pathname === '/robots.txt' || pathname === '/sitemap.xml' || pathname === '/404.html' || pathname.startsWith('/images/') || pathname.startsWith('/assets/')) {
+        if (pathname === '/' || pathname === '/rooms.html' || pathname === '/robots.txt' || pathname === '/sitemap.xml' || pathname === '/404.html' || pathname.startsWith('/images/') || pathname.startsWith('/assets/')) {
           next();
           return;
         }
@@ -113,6 +114,12 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, 'dist/public'),
     emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        home: path.resolve(import.meta.dirname, 'index.html'),
+        rooms: path.resolve(import.meta.dirname, 'rooms.html'),
+      },
+    },
   },
   server: {
     port,
