@@ -2,7 +2,6 @@ import { useEffect, useState, type FormEvent } from 'react';
 import {
   ArrowRight,
   BedDouble,
-  CalendarDays,
   Car,
   Check,
   ChevronRight,
@@ -45,13 +44,12 @@ const galleryItems = [
 ];
 
 const amenities = [
-  { label: 'Comfortable rooms', icon: BedDouble },
-  { label: 'Rooftop dining', icon: Utensils },
-  { label: 'Banquet hall', icon: CalendarDays },
-  { label: '24/7 front desk', icon: Clock3 },
+  { label: 'Comfortable Rooms', icon: BedDouble },
+  { label: 'Rooftop Dining', icon: Utensils },
+  { label: '24/7 Front Desk', icon: Clock3 },
   { label: 'Parking', icon: Car },
   { label: 'Wi-Fi', icon: Wifi },
-  { label: 'Convenient location', icon: Navigation },
+  { label: 'Convenient Location', icon: Navigation },
 ];
 
 function scrollToSection(id: string, closeMenu?: () => void) {
@@ -222,14 +220,14 @@ function App() {
           </div>
         </section>
 
-        <section id="amenities" className="scroll-mt-20 bg-secondary py-20 text-primary-foreground sm:py-28">
+        <section id="amenities" className="scroll-mt-20 bg-[#f4ecdf] py-20 text-foreground sm:py-28">
           <div className="container-wide">
             <SectionIntro eyebrow="The essentials" title="Everything you need to keep the day simple.">Useful amenities, clearly stated — for guests staying with us and people arriving for a gathering.</SectionIntro>
-            <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-primary-foreground/15 bg-primary-foreground/15 sm:grid-cols-3 lg:grid-cols-7">
+            <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-3 lg:grid-cols-6">
               {amenities.map(({ label, icon: Icon }) => (
-                <div key={label} className="bg-secondary px-4 py-7 text-center transition-colors hover:bg-primary/70">
+                <div key={label} className="bg-background px-4 py-7 text-center transition-colors hover:bg-muted">
                   <Icon size={24} strokeWidth={1.6} className="mx-auto mb-4 text-accent" />
-                  <p className="text-sm font-semibold leading-5 text-primary-foreground/90">{label}</p>
+                  <p className="text-sm font-semibold leading-5 text-foreground">{label}</p>
                 </div>
               ))}
             </div>
