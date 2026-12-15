@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, ChevronRight, ExternalLink, Menu, Phone, X } from 'lucide-react';
+import { FaInstagram, FaWhatsapp } from 'react-icons/fa6';
+import { AirVent, ArrowRight, ArrowUpDown, Car, Check, ChevronRight, Clock3, ConciergeBell, Dumbbell, ExternalLink, Menu, Phone, Utensils, WashingMachine, Wifi, X } from 'lucide-react';
 
 const phoneHref = 'tel:+917507545093';
 const whatsappHref = 'https://wa.me/917507545093';
+const instagramHref = 'https://www.instagram.com/hotel_royal_rasraj/';
 const mapsHref = 'https://maps.app.goo.gl/ymffrYxQ4Famiryd8?g_st=aw';
 
 const navItems = [
@@ -13,28 +15,43 @@ const navItems = [
   ['Banquet', 'banquet'],
   ['Amenities', 'amenities'],
   ['Gallery', 'gallery'],
-  ['Contact', 'contact'],
+  ['Reviews', 'reviews'],
 ] as const;
 
 const rooms = [
   {
     name: 'Standard Room',
-    description: 'A comfortable and practical stay for guests looking for a convenient room in Dhule.',
-    image: '/images/standard-room-placeholder.jpg',
-    alt: 'Placeholder image for a Standard Room at Royal Rasraj',
+    description: 'A comfortable and practical stay featuring essential amenities and a welcoming atmosphere, ideal for a relaxing visit.',
+    highlights: ['Comfortable Bedding', 'Attached Bathroom', 'Air Conditioning', 'Wi-Fi Access'],
+    image: '/images/standard-room-royal-rasraj.webp',
+    alt: 'Standard room at Royal Rasraj with a double bed and wood-finish bedside furnishings',
   },
   {
     name: 'Deluxe Room',
-    description: 'A welcoming room offering a comfortable space for a relaxed and convenient stay.',
-    image: '/images/deluxe-room-placeholder.jpg',
-    alt: 'Placeholder image for a Deluxe Room at Royal Rasraj',
+    description: 'Enjoy comfort with thoughtfully arranged interiors and a relaxing space designed for a pleasant and convenient stay.',
+    highlights: ['Spacious Interiors', 'Comfortable Bedding', 'Attached Bathroom', 'Air Conditioning'],
+    image: '/images/deluxe-room-royal-rasraj.webp',
+    alt: 'Deluxe room at Royal Rasraj with a double bed and bedside tables',
   },
   {
     name: 'Executive Room',
-    description: 'A comfortable choice for guests looking for a more spacious and convenient stay.',
-    image: '/images/executive-room-placeholder.jpg',
-    alt: 'Placeholder image for an Executive Room at Royal Rasraj',
+    description: 'Experience a spacious and comfortable setting, offering a welcoming environment for business and leisure travellers.',
+    highlights: ['Spacious Room Layout', 'Comfortable Bedding', 'Television', 'Air Conditioning'],
+    image: '/images/executive-room-royal-rasraj.webp',
+    alt: 'Executive room at Royal Rasraj with a double bed, air conditioning and curtained windows',
   },
+] as const;
+
+const amenities = [
+  { label: 'Room Service', icon: ConciergeBell },
+  { label: 'Wi-Fi Access', icon: Wifi },
+  { label: 'Air Conditioning', icon: AirVent },
+  { label: 'Gym Facility', icon: Dumbbell },
+  { label: 'Laundry Service', icon: WashingMachine },
+  { label: 'Parking', icon: Car },
+  { label: '24/7 Front Desk', icon: Clock3 },
+  { label: 'Dining Area', icon: Utensils },
+  { label: 'Elevator / Lift', icon: ArrowUpDown },
 ] as const;
 
 function siteHref(id: (typeof navItems)[number][1]) {
@@ -65,12 +82,12 @@ function RoomsHeader() {
           <a href="/#contact" className="rounded-full bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground transition hover:-translate-y-0.5 hover:bg-secondary" data-testid="link-rooms-header-contact">Contact</a>
         </div>
 
-        <button type="button" onClick={() => setMenuOpen((value) => !value)} className="rounded-lg p-2 text-secondary md:hidden" aria-expanded={menuOpen} aria-controls="rooms-mobile-navigation" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} data-testid="button-rooms-mobile-menu">
+        <button type="button" onClick={() => setMenuOpen((value) => !value)} className="rounded-lg p-2 text-secondary lg:hidden" aria-expanded={menuOpen} aria-controls="rooms-mobile-navigation" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} data-testid="button-rooms-mobile-menu">
           {menuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
       {menuOpen && (
-        <div id="rooms-mobile-navigation" className="border-t border-border bg-background px-5 py-4 md:hidden">
+        <div id="rooms-mobile-navigation" className="border-t border-border bg-background px-5 py-4 lg:hidden">
           <nav className="container-wide flex flex-col gap-1" aria-label="Mobile navigation">
             {navItems.map(([label, id]) => (
               <a href={siteHref(id)} key={id} onClick={() => setMenuOpen(false)} className="flex items-center justify-between border-b border-border/70 py-3 text-left text-sm font-semibold text-foreground" data-testid={`link-rooms-mobile-${id}`}>
@@ -92,7 +109,7 @@ function RoomsFooter() {
         <div className="grid gap-10 border-b border-primary-foreground/15 pb-10 md:grid-cols-[1.3fr_1fr_1fr]">
           <div>
             <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="120" height="75" className="h-16 w-24 object-contain" />
-            <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/70">A comfortable local hotel and banquet hall in Deopur, Dhule, with accommodation, rooftop dining and spaces for gatherings.</p>
+            <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/70">A comfortable hotel stay, enjoying dining restaurant and banquet hall in Deopur, Dhule, with accommodation, rooftop dining and spaces for gatherings.</p>
           </div>
           <div>
             <h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Explore</h2>
@@ -107,7 +124,14 @@ function RoomsFooter() {
             <a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm text-accent hover:underline" data-testid="link-rooms-footer-map">Google Maps <ExternalLink size={13} /></a>
           </div>
         </div>
-        <div className="flex flex-col justify-between gap-3 pt-6 text-xs text-primary-foreground/55 sm:flex-row"><span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved.</span><span>Comfortable stay · Deopur, Dhule</span></div>
+        <div className="flex flex-col justify-between gap-4 pt-6 text-xs text-primary-foreground/55 sm:flex-row sm:items-center">
+          <span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved.</span>
+          <div className="flex items-center gap-3">
+            <a href={instagramHref} target="_blank" rel="noopener noreferrer" aria-label="Visit Royal Rasraj on Instagram" className="grid size-9 place-items-center rounded-full border border-primary-foreground/20 text-primary-foreground/75 transition hover:-translate-y-0.5 hover:border-accent hover:text-accent" data-testid="link-rooms-footer-instagram"><FaInstagram size={17} /></a>
+            <a href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chat with Royal Rasraj on WhatsApp" className="grid size-9 place-items-center rounded-full border border-primary-foreground/20 text-primary-foreground/75 transition hover:-translate-y-0.5 hover:border-accent hover:text-accent" data-testid="link-rooms-footer-whatsapp"><FaWhatsapp size={18} /></a>
+          </div>
+          <span>Comfortable stay · Deopur, Dhule</span>
+        </div>
       </div>
     </footer>
   );
@@ -127,7 +151,7 @@ function RoomsApp() {
             <div className="max-w-3xl">
               <p className="eyebrow mb-3">Stay at Royal Rasraj</p>
               <h1 id="rooms-page-title" className="font-display text-5xl leading-[1.04] text-balance text-foreground sm:text-7xl">Rooms &amp; Stay</h1>
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-muted-foreground">Explore the room options at Royal Rasraj and contact the property directly with your questions.</p>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-muted-foreground">Explore the room options at Royal Rasraj. Experience warm hospitality and everyday comfort in rooms that make your time away from home feel just right.</p>
             </div>
           </div>
         </section>
@@ -140,21 +164,56 @@ function RoomsApp() {
             </div>
             <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {rooms.map((room) => (
-                <article key={room.name} className="overflow-hidden rounded-2xl border border-border bg-card soft-shadow">
+                <article key={room.name} className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card soft-shadow">
                   <div className="image-card relative overflow-hidden bg-muted">
-                    <img src={room.image} alt={room.alt} width="1200" height="900" className="aspect-[4/3] w-full object-cover" loading="lazy" />
-                    <span className="absolute bottom-4 left-4 rounded-full bg-secondary/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[.14em] text-primary-foreground">Placeholder image</span>
+                    <img
+                      src={room.image}
+                      alt={room.alt}
+                      width="1200"
+                      height="900"
+                      className="aspect-[4/3] w-full object-cover"
+                      style={{ objectPosition: room.name === 'Executive Room' ? 'center 55%' : 'center' }}
+                      loading="lazy"
+                    />
                   </div>
-                  <div className="flex min-h-[248px] flex-col p-6 sm:p-7">
+                  <div className="flex min-h-[360px] flex-1 flex-col p-6 sm:p-7">
                     <h3 className="font-display text-3xl leading-tight text-foreground">{room.name}</h3>
                     <p className="mt-4 text-[.98rem] leading-7 text-muted-foreground">{room.description}</p>
-                    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex w-fit items-center gap-2 pt-7 text-sm font-bold text-primary transition-colors hover:text-secondary" data-testid={`link-enquire-${room.name.toLowerCase().replace(' ', '-')}`}>
-                      Enquire <ArrowRight size={16} />
-                    </a>
+                    <ul className="mt-5 grid gap-2" aria-label={`${room.name} highlights`}>
+                      {room.highlights.map((highlight) => (
+                        <li key={highlight} className="flex items-center gap-2.5 text-sm text-secondary">
+                          <Check aria-hidden="true" size={16} className="shrink-0 text-accent" />
+                          <span>{highlight}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <div className="mt-auto pt-8">
+                      <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-secondary" data-testid={`link-enquire-${room.name.toLowerCase().replace(' ', '-')}`}>
+                        Enquire <ArrowRight size={16} />
+                      </a>
+                    </div>
                   </div>
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="bg-[#f4ecdf] py-12 sm:py-16" aria-labelledby="rooms-amenities-title">
+          <div className="container-wide">
+            <div className="max-w-2xl">
+              <p className="eyebrow mb-3">Helpful essentials</p>
+              <h2 id="rooms-amenities-title" className="font-display text-3xl leading-tight text-balance text-foreground sm:text-4xl">Amenities for a Comfortable Stay</h2>
+              <p className="mt-3 text-base leading-7 text-muted-foreground">Explore the amenities available to guests at Royal Rasraj.</p>
+            </div>
+            <ul className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-3">
+              {amenities.map(({ label, icon: Icon }) => (
+                <li key={label} className="flex items-center gap-3 rounded-xl border border-border/70 bg-background px-4 py-4 text-sm font-semibold text-foreground sm:gap-4 sm:px-5">
+                  <Icon aria-hidden="true" size={21} strokeWidth={1.7} className="shrink-0 text-accent" />
+                  <span>{label}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       </main>

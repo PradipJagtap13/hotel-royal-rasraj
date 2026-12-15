@@ -1,16 +1,25 @@
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
+import type { ErrorInfo } from 'react';
 
 import RoomsApp from './RoomsApp';
 import { ErrorBoundary } from '@/components/error-boundary';
 
 import './index.css';
 
-createRoot(document.getElementById('root')!, {
-  onCaughtError: (error, errorInfo) => {
+const rootElement = document.getElementById('root')!;
+const rootOptions = {
+  onCaughtError: (error: unknown, errorInfo: ErrorInfo) => {
     console.error(error, errorInfo.componentStack);
   },
-}).render(
+};
+const app = (
   <ErrorBoundary>
     <RoomsApp />
-  </ErrorBoundary>,
+  </ErrorBoundary>
 );
+
+if (rootElement.hasChildNodes()) {
+  hydrateRoot(rootElement, app, rootOptions);
+} else {
+  createRoot(rootElement, rootOptions).render(app);
+}
