@@ -255,7 +255,7 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="absolute right-5 top-5 z-20 flex items-center gap-2 sm:right-7 sm:top-7" role="group" aria-label="Hero slideshow controls">
+          <div className="absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2 sm:bottom-7" role="group" aria-label="Hero slideshow controls">
             <button type="button" onClick={() => setActiveHeroSlide((current) => (current - 1 + heroSlides.length) % heroSlides.length)} className="grid size-9 place-items-center rounded-full bg-secondary/75 text-primary-foreground shadow-sm backdrop-blur transition hover:bg-secondary" aria-label="Show previous hero image" data-testid="button-hero-previous">
               <ChevronLeft size={18} />
             </button>
@@ -518,14 +518,17 @@ function App() {
         <div className="container-wide">
           <div className="grid gap-10 border-b border-primary-foreground/15 pb-10 md:grid-cols-[1.3fr_1fr_1fr]">
             <div>
-              <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="120" height="75" className="h-16 w-24 object-contain" />
+              <div className="inline-flex shrink-0 items-center gap-3 whitespace-nowrap">
+                <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="74" height="46" className="h-11 w-[72px] object-contain" />
+                <span className="border-l border-primary-foreground/30 pl-3 font-display text-[clamp(1.45rem,2.2vw,2rem)] font-medium leading-none tracking-[-.02em] text-primary-foreground">Royal Rasraj</span>
+              </div>
               <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/70">A comfortable hotel stay, enjoying dining restaurant and banquet hall in Deopur, Dhule, with accommodation, rooftop dining and spaces for gatherings.</p>
             </div>
              <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Explore</h2><nav className="mt-4 grid gap-2.5" aria-label="Footer navigation">{navItems.map(([label, id]) => id === 'rooms' ? <a href="/rooms.html" key={id} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</a> : <button type="button" key={id} onClick={() => scrollToSection(id)} className="w-fit text-sm text-primary-foreground/70 transition hover:text-accent" data-testid={`link-footer-${id}`}>{label}</button>)}</nav></div>
             <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Contact</h2><address className="mt-4 not-italic text-sm leading-7 text-primary-foreground/70">Mumbai Agra Highway,<br />Nagao Bari, Diversion Road,<br />Deopur, Dhule,<br />Maharashtra 424005, India</address><a href={phoneHref} className="mt-3 block text-sm font-semibold text-primary-foreground hover:text-accent" data-testid="link-footer-phone">+91 75075 45093</a><a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm text-accent hover:underline" data-testid="link-footer-map">Google Maps <ExternalLink size={13} /></a></div>
           </div>
           <div className="flex flex-col justify-between gap-4 pt-6 text-xs text-primary-foreground/55 sm:flex-row sm:items-center">
-            <span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved by Demo Creator.</span>
             <div className="flex items-center gap-3">
               <a href={instagramHref} target="_blank" rel="noopener noreferrer" aria-label="Visit Royal Rasraj on Instagram" className="grid size-9 place-items-center rounded-full border border-primary-foreground/20 text-primary-foreground/75 transition hover:-translate-y-0.5 hover:border-accent hover:text-accent" data-testid="link-footer-instagram"><FaInstagram size={17} /></a>
               <a href={whatsappFooterHref} target="_blank" rel="noopener noreferrer" aria-label="Chat with Royal Rasraj on WhatsApp" className="grid size-9 place-items-center rounded-full border border-primary-foreground/20 text-primary-foreground/75 transition hover:-translate-y-0.5 hover:border-accent hover:text-accent" data-testid="link-footer-whatsapp"><FaWhatsapp size={18} /></a>

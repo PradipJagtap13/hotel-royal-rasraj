@@ -108,7 +108,10 @@ function RoomsFooter() {
       <div className="container-wide">
         <div className="grid gap-10 border-b border-primary-foreground/15 pb-10 md:grid-cols-[1.3fr_1fr_1fr]">
           <div>
-            <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="120" height="75" className="h-16 w-24 object-contain" />
+            <div className="inline-flex shrink-0 items-center gap-3 whitespace-nowrap">
+              <img src="/images/royal-rasraj-hotel-logo.png" alt="Royal Rasraj Hotel official crest logo" width="74" height="46" className="h-11 w-[72px] object-contain" />
+              <span className="border-l border-primary-foreground/30 pl-3 font-display text-[clamp(1.45rem,2.2vw,2rem)] font-medium leading-none tracking-[-.02em] text-primary-foreground">Royal Rasraj</span>
+            </div>
             <p className="mt-4 max-w-sm text-sm leading-7 text-primary-foreground/70">A comfortable hotel stay, enjoying dining restaurant and banquet hall in Deopur, Dhule, with accommodation, rooftop dining and spaces for gatherings.</p>
           </div>
           <div>
