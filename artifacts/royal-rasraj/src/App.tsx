@@ -528,12 +528,12 @@ function App() {
             <div><h2 className="text-sm font-bold uppercase tracking-[.12em] text-accent">Contact</h2><address className="mt-4 not-italic text-sm leading-7 text-primary-foreground/70">Mumbai Agra Highway,<br />Nagao Bari, Diversion Road,<br />Deopur, Dhule,<br />Maharashtra 424005, India</address><a href={phoneHref} className="mt-3 block text-sm font-semibold text-primary-foreground hover:text-accent" data-testid="link-footer-phone">+91 75075 45093</a><a href={mapsHref} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm text-accent hover:underline" data-testid="link-footer-map">Google Maps <ExternalLink size={13} /></a></div>
           </div>
           <div className="flex flex-col justify-between gap-4 pt-6 text-xs text-primary-foreground/55 sm:flex-row sm:items-center">
-            <span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved by Demo Creator.</span>
+            <span>© {new Date().getFullYear()} Royal Rasraj. All rights reserved.</span>
             <div className="flex items-center gap-3">
               <a href={instagramHref} target="_blank" rel="noopener noreferrer" aria-label="Visit Royal Rasraj on Instagram" className="grid size-9 place-items-center rounded-full border border-primary-foreground/20 text-primary-foreground/75 transition hover:-translate-y-0.5 hover:border-accent hover:text-accent" data-testid="link-footer-instagram"><FaInstagram size={17} /></a>
               <a href={whatsappFooterHref} target="_blank" rel="noopener noreferrer" aria-label="Chat with Royal Rasraj on WhatsApp" className="grid size-9 place-items-center rounded-full border border-primary-foreground/20 text-primary-foreground/75 transition hover:-translate-y-0.5 hover:border-accent hover:text-accent" data-testid="link-footer-whatsapp"><FaWhatsapp size={18} /></a>
             </div>
-            <span>Comfortable stay · Deopur, Dhule</span>
+            <span>Note · Design for Demo Phase | Preview</span>
           </div>
         </div>
       </footer>
